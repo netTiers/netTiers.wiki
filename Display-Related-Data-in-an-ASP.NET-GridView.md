@@ -1,6 +1,6 @@
 Typically when you display a datagrid you will want to show data from a related table. There are 3 different ways to accomplish this with NetTiers. You can use a custom stored procedure, deepload functionality from the code behind, or a strongly typed datasource control. We'll provide an example of each.
 
-### 1. Custom Stored Procedure
+## 1. Custom Stored Procedure
 NetTiers allows you to write custom stored procedures which are translated into methods that return a standard DataSet. The stored procedure must be named _Table_Method (Substituting Table with the name of the table where you want to method to appear). In our example we are going to create a stored procedure with our related data for the Northwinds Orders table. Our stored procedure looks like the following:
 
 ```sql
@@ -79,7 +79,7 @@ protected void Page_Load(object sender, EventArgs e)
 
 ![Orders List Grid](https://raw.githubusercontent.com/wiki/netTiers/netTiers/images/JoinedList1.jpg)
 
-### 2. Deepload from the code behind
+## 2. Deepload from the code behind
 This method is preferred over the `Custom Stored Procedure` method of getting related data, but you still may find times when the previous method may be a better fit.
 
 Every entity has a corresponding `DeepLoad` method. This method uses the metadata in SQL to retrive information about the relationships between your tables. This makes it easy to get a related column.
@@ -130,7 +130,7 @@ Once the page loads we have a grid with related data.
 
 One of the reasons that this method is probably preferred is that we didn't have to do any additional coding to achieve the same result as creating a custom procedure. A big time saver!
 
-### 3. Strongly typed datasource control.
+## 3. Strongly typed datasource control.
 It might be hard to believe, but it gets even easier. NetTiers provides us with a set of strongly typed datasources. When you use this method it does not require any code at all!{BR}
 As before we create the GridView in the page, but this time we also add a datasource:
 ```html
