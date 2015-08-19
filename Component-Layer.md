@@ -164,12 +164,11 @@ A Service instance serves as a workspace for implementing your types' behavior. 
 
 #### Architecture Example:
 Take for example a complex b2b and b2c commerce site.  There might be several different 
-(((
-*check the inventory, 
-*validate employee, 
-*check employee pricing 
-*discover and calculate vendor shipping from 3rd party for a given set of weight of all the products.
-)))
+
+* check the inventory, 
+* validate employee, 
+* check employee pricing 
+* discover and calculate vendor shipping from 3rd party for a given set of weight of all the products.
 
 #### Processors:
 A Processor is considered a logical unit of work and you are responsible for creating the processors or behavior for your application.  Now, it would be overkill if you had to create processors for CRUD as well, so those methods are exposed as part of the API for each service.
