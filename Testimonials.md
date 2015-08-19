@@ -11,7 +11,7 @@ John Pether
 ```
 I used to spend the majority of my time building the unique DAL and BLL layers required for each project. Using .netTiers, I can accomplish the same tasks in 1/10th of the time without cutting any corners!
 ```
-Charlie Kilian [Lutz Software Solutions] (http://www.lutzsoftware.com)
+Charlie Kilian, [Lutz Software Solutions] (http://www.lutzsoftware.com)
 
 ```
 CodeSmith saves you time. NetTiers will change your approach to software development. .netTiers has condensed entire phases of the project lifecycle in to a few minutes. You wont be able to keep from grinning every time you use it.
