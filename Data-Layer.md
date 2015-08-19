@@ -1,4 +1,3 @@
-## Data Layer:
 Using a layered approach when building out a framework gives you lots of flexibility especially when it comes to your data layer.  
 
 ### Why a separate layer for the data access?
