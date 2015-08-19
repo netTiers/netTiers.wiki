@@ -263,13 +263,13 @@ Some of these interfaces are :
 
 * **IEntityId<Entity>** - Gives exposure to an encapsulated primary key for your entity.  Supports containment of composite primary keys. 
 * **IEntity**- A .netTiers interface that provides all the functionality required for a .netTiers entity.
-* **IComparable **- Implements the ability to compare two entities types.
-* **ICloneable **- Implements the ability to clone an entity 
-* **IEditableObject **- Implements the ability to commit or rollback changes to an object that is used as a datasource.
-* **IComponent **-  Implements functionality required by all .Net System.ComponentModel Components. 
-* **INotifyPropertyChanged **-  Notifies subscribed clients that a property value has changed.
-* **IDataErrorInfo **-  Provides the functionality to offer custom error information that a user interface can bind to.
-* **IDeserializationCallback **-  Indicates that a class is to be notified when deserialization of the entire object graph has been completed.
+* **IComparable**- Implements the ability to compare two entities types.
+* **ICloneable**- Implements the ability to clone an entity 
+* **IEditableObject**- Implements the ability to commit or rollback changes to an object that is used as a datasource.
+* **IComponent**-  Implements functionality required by all .Net System.ComponentModel Components. 
+* **INotifyPropertyChanged**-  Notifies subscribed clients that a property value has changed.
+* **IDataErrorInfo**-  Provides the functionality to offer custom error information that a user interface can bind to.
+* **IDeserializationCallback**-  Indicates that a class is to be notified when deserialization of the entire object graph has been completed.
 
 ### What about generated views?  Are they entities?
 Generated views object types are not considered entities, although they share many similar attributes. View objects do not maintain state because they currently can not be persisted back into the database.    
@@ -279,18 +279,18 @@ One of the most powerful features that .netTiers provides to manage the integrit
 
 There are several properties that assist you in managing your business rules.   There are several built in validators ready to use out of the box.
 
-* **NotNull **- Determines the if the database column accepts null values.
-* **StringMaxLength **- Compares against the column width for the property.
-* **StringRequired **- Determines if the column allows empty string entries.
-* **MaxWords **- Determines whether the property has exceeted the maximum number of words
-* **RegexIsMatch **- Determines whether current property matches the regular expression
-* **LessThanOrEqualToValue **- Less than or equal to current value of property
-* **LessThanValue **- - Less than current value of property
-* **EqualsValue **- Equals current value of property
-* **GreaterThanValue **- Greater than current value of property
-* **GreaterThanOrEqualToValue **- Greater than or equal to current value of property
+* **NotNull**- Determines the if the database column accepts null values.
+* **StringMaxLength**- Compares against the column width for the property.
+* **StringRequired**- Determines if the column allows empty string entries.
+* **MaxWords**- Determines whether the property has exceeted the maximum number of words
+* **RegexIsMatch**- Determines whether current property matches the regular expression
+* **LessThanOrEqualToValue**- Less than or equal to current value of property
+* **LessThanValue**- - Less than current value of property
+* **EqualsValue**- Equals current value of property
+* **GreaterThanValue**- Greater than current value of property
+* **GreaterThanOrEqualToValue**- Greater than or equal to current value of property
 * **CompareValues<T>** - Compares values of T using a comparer
-* **InRange<T> **- Ensures T is within a min and max of a Range<T> using a Comparer.
+* **InRange<T>**- Ensures T is within a min and max of a Range<T> using a Comparer.
 
 However, we certainly understand that while those are all very useful, they do not cover the spectrum of potential business rules. The most important aspect of the rule engine is that all of the Validators are validated by a delegate which is called ValidationRuleHandler, through which you can set up using any ValidationRule, so long as it returns a bool value.
 
