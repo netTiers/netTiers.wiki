@@ -1,6 +1,6 @@
 There are times when one wants to modify entity or log data before entity is saved or updated to database. This logic can be implemented to EntityProviderBase.cs files EntityProviderBase<Entity, EntityKey> class by overriding the protected override void OnDataRequesting(CommandEventArgs e) method. 
 
-Example: update entitys created and updated timestamps if such properties exists in entity:
+Example: update entities created and updated timestamps if such properties exists in entity:
 
 ```csharp
         protected override void OnDataRequesting(CommandEventArgs e)
