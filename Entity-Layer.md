@@ -20,14 +20,15 @@ The entity first came to be known as the Entity Relation model, ERM. You can rea
 
 **Example: Customer Entity**
 
-{{{{
+```csharp
 ///An example object graph of a customer entity looks like this.
 /// Customer Parent
 ///   Order 1:1
 ///    OrderDetails //1:M
 ///    ProductCollection //1:M
 ///   CustomerDemographics //1:M
-///   CustomerDemographicsCollection_From_CustomerCustomerDemo //M:M}}}}
+///   CustomerDemographicsCollection_From_CustomerCustomerDemo //M:M
+```
 
 ### EntityBase
 The entities all inherit from two parent classes, the user class called EntityBase.cs which inherits from EntityBaseCore.generated.cs, the generated class.  As mentioned earlier, every .generated class will be generated over and over again, do not modify these classes as your work will be lost when you regenerate your code. 
