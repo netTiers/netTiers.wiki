@@ -9,7 +9,7 @@ SecurityContext.IsAuthorized("GetAll");
 
 This makes a call to the generic SecurityContext class's IsAuthorized who asks the security application block if the current user has access to the provided rule. The rule is the name of the entity plus the name of the function, so in this case it would be looking for a rule called Customer.GetAll; so if the user belongs to the roles/users who are listed in the expression for this rule in your security application block xml then they get access, if not IsAuthorized throws an exception.
 
-To get this all working you need to add the Microsoft.Practices.EnterpriseLibrary.Security.Cache.CachingStore.CachingStoreProvider.dll file (in your Microsoft Enterprise Library January 2006 folder's bin folder) to your References folder (located in the folder with your solution file), and then add this reference to your Website project (or Winforms if you are not using ASP.Net).
+To get this all working you need to add the `Microsoft.Practices.EnterpriseLibrary.Security.Cache.CachingStore.CachingStoreProvider.dll` file (in your Microsoft Enterprise Library January 2006 folder's bin folder) to your References folder (located in the folder with your solution file), and then add this reference to your Website project (or Winforms if you are not using ASP.Net).
 
 Now open your web.config and find your <namespace>.Data section and then open your provider tag and change the attribute enableMethodAuthorization to true.
 
