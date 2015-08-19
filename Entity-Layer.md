@@ -1,4 +1,4 @@
-### What is an Entity?### 
+### What is an Entity?
 An Entity is not a regular .net type, it is a significant type that holds an intrinsic meaning that is essential in your application. Entities can be real or conceptual and in business applications, which .netTiers is tailored to, holds a special meaning to the data. For example: an Employee, an Order and OrderDetail are all entities. Entities are malleable and have a lifecycle, and their types must take extra special checks and balances to ensure the integrity of the entity. 
 
 You can **think of an Entity as the Reflection of a Database-table exposed in Object Oriented fashion**. The Word Entity is the same which is commonly used and mostly for a Database-Table. So in the .Net environment an **object reflecting a Database-table cascadingly**, Exposing its Columns as class-Properties, Carefully matching the Data Types between a database-column and a .Net-Type(Let say string for varchar and Int16 for smallint).
