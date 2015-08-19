@@ -186,122 +186,121 @@ generated website project. This is useful if you've customized your web.config a
   * Exponential - Each sleep will increase exponential by n^attempts milliseconds. 
 
 **RetrySleepTime:** The number of milliseconds that the current thread will sleep between attempts. Sleep only occurs if an exception is thrown. 
- 
 
-===2.11: 08. Stored Procedures - Advanced===   Top 
+### 2.11: 08. Stored Procedures - Advanced
+![Default Values](https://raw.githubusercontent.com/wiki/netTiers/netTiers/images/PS_08_Updated.gif)
 
-[imageauto|Default Values|{UP}DocumentationImages%2fPS_08_Updated.gif]
+**DeleteSuffix:**  Suffix to use for all generated DELETE stored procedures. 
 
-'''DeleteSuffix:'''  
-Suffix to use for all generated DELETE stored procedures. 
+**FindSuffix:**  Suffix to use for all generated selective FIND stored procedures. 
 
-'''FindSuffix:'''  
-Suffix to use for all generated selective FIND stored procedures. 
+**GrantReadUser:** Optional user or role to GRANT EXEC Procedure permissions to (for all generated ''read-only'' procedures)
 
-'''GrantReadUser:''' 
-Optional user or role to GRANT EXEC Procedure permissions to (for all generated ''read-only'' procedures)
+**GrantUser:** Optional user or role to GRANT EXEC Procedure permissions to (for all generated procedures)
 
-'''GrantUser:''' 
-Optional user or role to GRANT EXEC Procedure permissions to (for all generated procedures)
+**ProcedurePrefix:** The prefix to attach to the stored procedure names, ex: "usp_" will give you "usp_Orders_GetList" 
 
-'''ProcedurePrefix:''' 
- The prefix to attach to the stored procedure names, ex: "usp_" will give you "usp_Orders_GetList" 
+**SelectAllSuffix:** Suffix to use for all generated selective SELECT stored procedures. 
 
-'''SelectAllSuffix:'''  
-Suffix to use for all generated selective SELECT stored procedures. 
+**UpdateSuffix:** Suffix to use for all generated selective Update stored procedures. 
 
-'''UpdateSuffix:'''  
-Suffix to use for all generated selective Update stored procedures. 
-
-===2.12: 09. CodeStyle - Advanced===   Top 
-
-[imageauto|Shown Filled|{UP}PS_09_updated.gif]
+### 2.12: 09. CodeStyle - Advanced
+![Shown Filled](https://raw.githubusercontent.com/wiki/netTiers/netTiers/images/PS_09_updated.gif)
    
+**AliasFilePath:** Optional File Path to a table/object alias file. If you have a table name called "Customers" and you wanted it to be "Customer" then you would create a "Customer" table. Create a NewLine Delimited list of the table names and their Aliases, seperated by a colon. This is also useful if you encounter a naming collision with a type that's already included in the .Net Framework. For example if you have a table named Environment, then you will get a naming conflict with the .Net Type Environment. 
 
-'''AliasFilePath:''' 
-Optional File Path to a table/object alias file. If you have a table name called "Customers" and you wanted it to be "Customer" then you would create a "Customer" table. Create a NewLine Delimited list of the table names and their Aliases, seperated by a colon. This is also useful if you encounter a naming collision with a type that's already included in the .Net Framework. For example if you have a table named Environment, then you will get a naming conflict with the .Net Type Environment. 
+Alias.txt
+ * Customers:Customer
+ * Orders:Order
 
-{{Alias.txt
-*Customers:Customer
-*Orders:Order}}
-
-'''BaseClassFormat:''' 
+**BaseClassFormat:** 
 The format for any base class name. Parameter {0} is replaced by the original class name. 
 
-'''ChangeUnderscoreToPascalCase:''' 
+**ChangeUnderscoreToPascalCase:** 
 If set to true, attempts to treat underscores '_' and dashes '-' as word separators for Pascal casing.  For example, a table named "aspnet_users" will get converted to "AspnetUsers".
 
-'''CollectionFormat:''' 
+**CollectionFormat:** 
 The format for any collection class name. Parameter {0} is replaced by the collection item class name. 
 
-'''ColumnClassNameFormat:''' 
+**ColumnClassNameFormat:** 
 The format used by the Column ClassNameFormat.  Parameter {0} is replaced by the original class name.
 
-'''ComparerClassNameFormat:''' 
+**ComparerClassNameFormat:** 
 The format used by the Comparer ClassNameFormat.  Parameter {0} is replaced by the original class name.
 
-'''EntityFormat:''' 
+**EntityFormat:** 
 The format for entity class name. Parameter {0} is replaced by the trimmed table name, in Pascal case. 
 
-'''EntityKeyFormat:''' 
+**EntityKeyFormat:** 
 The format for the entity key class names.  Parameter {0} is replaced by the trimmed table name, in Pascal case.
 
-'''EnumFormat:''' 
+**EnumFormat:** 
 The format for any Enum.  Parameter {0} is replaced by the original class name.
 
-'''EventArgsClassNameFormat:''' 
+**EventArgsClassNameFormat:** 
 The format used by the EventArgs ClassNameFormat.  Parameter {0} is replaced by the original class name.
 
-'''EventHandlerClassNameFormat:''' 
+**EventHandlerClassNameFormat:** 
 The format used by the EventHandler ClassNameFormat.  Parameter {0} is replaced by the original class name.
 
-'''GenericListFormat:''' 
+**GenericListFormat:** 
 The format for the tables generic class name. Parameter {0} is replaced by the name of the class that will be stored in the list. 
 
-'''GenericViewFormat:''' 
+**GenericViewFormat:** 
 The format for the views generic class name. Parameter {0} is replaced by the name of the class that will be stored in the list. 
 InterfaceFormat: The format for any interface name. Parameter {0} is replaced by the original interface name based on the class name. 
 
-'''InterfaceFormat:'''  
+**InterfaceFormat:**  
 The format for the Interface names. Parameter {0} is replaced by the secondary class name 
 
-'''ManyToManyFormat:'''  
+**ManyToManyFormat:**  
 The format for many to many methods. Parameter {0} is replaced by the secondary class name 
 
-'''MethodNames:''' The names to use for various generated methods.
-*'''BulkInsert:''' The name of the method used to perform a BulkInsert operation.
-*'''DeepLoad:''' The name of the method used to perform a DeepLoad operation.
-*'''DeepSave:''' The name of the method used to perform a DeepSave operation.
-*'''Delete:''' The name of the method used to perform a Delete operation.
-*'''Find:''' The name of the method used to perform a Find operation.
-*'''Get:''' The name of the method used to perform a Get operation.
-*'''GetAll:''' The name of the method used to perform a GetAll operation.
-*'''GetPaged:''' The name of the method used to perform a GetPaged operation.
-*'''GetTotalItems:''' The name of the method used to perform a GetTotalItems operation.
-*'''Insert:''' The name of the method used to perform an Insert operation.
-*'''Save:''' The name of the method used to perform a Save operation.
-*'''Update:''' The name of the method used to perform a Update operation.
+**MethodNames:** The names to use for various generated methods.
 
+***BulkInsert:** The name of the method used to perform a BulkInsert operation.
 
-'''ProviderFormat:'''  
+***DeepLoad:** The name of the method used to perform a DeepLoad operation.
+
+***DeepSave:** The name of the method used to perform a DeepSave operation.
+
+***Delete:** The name of the method used to perform a Delete operation.
+
+***Find:** The name of the method used to perform a Find operation.
+
+***Get:** The name of the method used to perform a Get operation.
+
+***GetAll:** The name of the method used to perform a GetAll operation.
+
+***GetPaged:** The name of the method used to perform a GetPaged operation.
+
+***GetTotalItems:** The name of the method used to perform a GetTotalItems operation.
+
+***Insert:** The name of the method used to perform an Insert operation.
+
+***Save:** The name of the method used to perform a Save operation.
+
+***Update:** The name of the method used to perform a Update operation.
+
+**ProviderFormat:**  
 The format for any provider class name. Parameter {0} is replaced by the original class name 
 
-'''SafeNamePrefix:'''  
+**SafeNamePrefix:**  
 Used to prefix names that would be unsafe (invalid) in C#.  I.e. C# keywords, any characters except letters, digits (Not first char, though), and '_'.  Note:  Although spaces are not valid in C# names, they will automatically be removed.  Dashes are also invalid, but can be supressed using the 'ChangeUnderscoreToPascalCase' option.
 
-'''ServiceClassNameFormat:'''  
+**ServiceClassNameFormat:**  
 The format for the Service Class names.  Parameter {0} is replaced by the related entity's class name.
 
-'''StrippedTablePrefixes:'''  
+**StrippedTablePrefixes:**  
 The table prefixes to strip from the classes name, delimited by comma. 
 
-'''StrippedTableSuffixes:'''  
+**StrippedTableSuffixes:**  
 The table suffixes to strip from the class name, delimited by semi-colon and case sensitive.
 
-'''UsePascalCasing:'''  
+**UsePascalCasing:**  
 Used to determine the type of pascal casing used.  None - no casing is done, Style1 - original casing which does not convert uppercase characters,  Style2 - newer casing that does convert uppercase 
 
-==3 .netTiers Generation==   Top
+## 3 .netTiers Generation
  
 Generate: 
 Save Property Set: 
@@ -312,11 +311,9 @@ Second, click the arrows depicted by the green area to expand the window so you 
 
 Generate:  
  Third, click the generate button and wait approximately 30 seconds to 2 minutes depending on this size of the database. Depending on whether or not you chose to view the Generation Report, once .netTiers is completed, your default browser will pop-up showing the generation report.  
-  
 
-===3.1: Reading the Generation Report===   
-
-[imageauto|Generation Report|{UP}DocumentationImages%2fPS_10_Report.gif]
+### 3.1: Reading the Generation Report    
+![Generation Report](https://raw.githubusercontent.com/wiki/netTiers/netTiers/images/PS_10_Report.gif)
  
 Summary: 
 The summary section of the report gives you an overall synopsis of total objects or errors that occured during the generation process. 
@@ -327,117 +324,107 @@ The documentation section has a link back to the official .netTiers documentatio
 Details - Generated Classes: This is a "rather long" list of all your generated objects. This is useful if you added a new table to your generation process, but you don't see the objects for them, you can check here and verify if the table actually got created.  
 
 
-===3.2: Verifying Complete Generation===   Top
+### 3.2: Verifying Complete Generation
 
  Browse to OutputDirectory: 
 Using Windows Explorer, browse to the OutputDirectory that you chose earlier in the setup process. You will see a solution file, along with several directories. Each directory represents usually Tier in generated code. Let's make sure your generation process was completely successful before you import this into an existing solution if you already have one. 
-
-[imageauto|Folder Structure|{UP}DocumentationImages%2fPS_00_FolderStructure.gif]
+![Folder Structure](https://raw.githubusercontent.com/wiki/netTiers/netTiers/images/PS_00_FolderStructure.gif)
 
 Open Solution: 
 Double click this solution file. You can later attach any new project to this solution. However, even if you're starting from scratch we recommend making a new solution, that is yours and simply importing this solution into your solution. This will allow you to change things up as much as you want in a flexible manner and still not have to worry about ruining anything. Things like SCC can potentially change the way you work with the templates, so careful seperation will allow you to be happy with the results. This new solution can be a Master Solution of sorts that can contains a web/winforms app, and includes the NetTiers projects. You would also have our Generated solution, which is nice and lean for your quick entity and data layer modifications. 
-
-[imageauto|Project Organization|{UP}DocumentationImages%2fPS_12_VSOpen.gif]
+![Project Organization](https://raw.githubusercontent.com/wiki/netTiers/netTiers/images/PS_12_VSOpen.gif)
 
 Compile Solution: 
 Now that you're solution is open, the first thing we want to do is build all the libraries to ensure that .netTiers generated valid c# code.  If you've configured your solution as I have, that's 7 projects thatwere
 
-'''How's that for a Time Saver!'''
-
-[imageauto|Compile Your Generated Code|{UP}DocumentationImages%2fPS_12_Build.gif]   
+**How's that for a Time Saver!**
+![Compile Your Generated Code](https://raw.githubusercontent.com/wiki/netTiers/netTiers/images/PS_12_Build.gif)
 
 Build Result: 
 You can monitor the build process through the output window, we've shown it here completed and more importantly successful.
 
-[imageauto|Build Results|{UP}DocumentationImages%2fPS_12_BuildReport.gif]
+![Build Results](https://raw.githubusercontent.com/wiki/netTiers/netTiers/images/PS_12_BuildReport.gif)
 
-  
-
-==4 .netTiers Configuration==   Top
-  
-[imageauto|Configuration|{UP}DocumentationImages%2fPS_13_Configuration.gif]
+## 4 .netTiers Configuration
+![Build Results](https://raw.githubusercontent.com/wiki/netTiers/netTiers/images/PS_13_Configuration.gif)
 
 Open Web/App.config:  
 Opening the web/app configuration. If you've chosen to have .netTiers generate a web application project for you, then you should already have a configuration that is property configured. You can choose to skip over this step. Otherwise, if you're working on an existing project or a winforms application, then follow along. 
 The configuration depicted has the configuration along with the Enterprise Library and Atlas configuration. 
 
 The configSection that you need to be concerned with is: 
-<code lang="XML" linenumbers="false">
+```xml
 <section name="Northwind.Data" 
             type="Northwind.Data.Bases.NetTiersServiceSection, Northwind.Data"                         allowDefinition="MachineToApplication" 
             restartOnExternalChanges="true" /> 
-</code>
+```
 
 Remember, the Connection String name corresponds to the Asp.Net ConnectionString config section you are using. The Northwind.Data Section of the configuration is the critical data that .netTiers needs to know in order to run successfully at runtime. 
 
-'''Name:'''  
+**Name:**  
 This is the name of your provider. You will be able to access this provider by name if you don't configure it as the default provider. 
 
-'''Type: ''' 
+**Type: ** 
 This is the Fully qualified Type string of this configured provider. 
 
-'''ConnectionStringName:'''  
+**ConnectionStringName:**  
 The first thing you want to do is save your property set, which is noted by the Arrow and turquoise highlight. This enables you to quickly reload your property without having to re-configure your property set. 
 
-'''EntityFactoryType:  '''
+**EntityFactoryType:  **
 The entity factory type provides an entity creational factory that dynamically finds where your entity is located and creates a version of that entity. hooks for user interaction during the creational process of the entity. It allows you to maybe subscribe to event if you needed to or have something process the entity prior to setting the data from the data reader. This is also useful in case you've selected the DomainModel, in which case, you want to create Domain objects, but they are not visible to the Data Layer, so you would have to "discover" these types. 
 Ex:Northwind.Entities.EntityFactory 
 
-'''UseEntityFactory:'''  
+**UseEntityFactory:**  
 Indicating if you want to use the EntityFactory for creation of the entities. This is required to be true, if youv'e selected the domain model. 
 
-'''EnableEntityTracking: '''This allows you to have a performant entity cache using Enterprise Library's ObjectBuilder, Locator class in your application using weak references so that if there no references to the entity, it will be garbage collected. 
+**EnableEntityTracking: **This allows you to have a performant entity cache using Enterprise Library's ObjectBuilder, Locator class in your application using weak references so that if there no references to the entity, it will be garbage collected. 
 
-'''EnableMethodAuthorization: '''
+**EnableMethodAuthorization: **
  If using one of the two component layer projects, this will enable runtime code authorization utilizing Microsoft Asp.net's Role Provider and Microsoft Enterprise Library Authorization Provider. You might want to leave this as false until you can get a grasp of the framework, and have time to configure the required rules for using Method Authorization. 
 
-'''UseStoredProcedure: '''
+**UseStoredProcedure: **
  If you chose not to execute all of those procs onto the server, there is a file called procedures.xml that essentially is an xml?ed version of the procedures. Setting useStoredProcedure to false, causes NetTiers to simply use parameterized SQL instead of the crud procs. This is useful if you would like to organize your stored procedures. 
 
-==5 Ready to Code==   Top
-
-[imageauto|Intellisense|{UP}DocumentationImages%2fPS_14_WebForm1.gif]
-
+==5 Ready to Code
+![Intellisense](https://raw.githubusercontent.com/wiki/netTiers/netTiers/images/PS_14_WebForm1.gif)
 
 Strongly Typed DataSource controls: You will find that just by typing <data: you will see a list of your DataSource controls ready to be used to get ahold of your data. These maintain the ObjectDataSource controls event model, except they are geared to your data. 
 
-[imageauto|Intellisense|{UP}DocumentationImages%2fPS_14_WebForm2.gif]
+![Intellisense](https://raw.githubusercontent.com/wiki/netTiers/netTiers/images/PS_14_WebForm2.gif)
 
 When you select the SelectMethod Attribute, you will see via intellisense a list of all available methods from your domain. How cool is that! 
 
-[imageauto|Web Form|{UP}DocumentationImages%2fPS_14_WebForm3.gif]
+![Web Form](https://raw.githubusercontent.com/wiki/netTiers/netTiers/images/PS_14_WebForm3.gif)
 
 Here's an example of a webform in it's minimilist form, that would display a grid of all Employees with Auto-Generated columns.  
 
- [imageauto|Design View|{UP}DocumentationImages%2fPS_14_Webform4Designc.gif]
+![Design View](https://raw.githubusercontent.com/wiki/netTiers/netTiers/images/PS_14_Webform4Designc.gif)
 
 Taking the form and selecting only the columns that I want, we create a nice grid.
 
 Here's the result of of the form. The wonderful part of the Typed DataSource control is that you don't have to do anything when you want to edit/insert/delete an object.  You simply have the grid call the Edit/Delete/Insert command, which can be done a variety of ways in ASP.net 2.0.
 
-[imageauto|Results|{UP}DocumentationImages%2fPS_14_WebForm4DesignResults.gif]
+![Results](https://raw.githubusercontent.com/wiki/netTiers/netTiers/images/PS_14_WebForm4DesignResults.gif)
 
- 
-[imageauto|Edit|{UP}DocumentationImages%2fPS_14_WebForm4EditComplete.gif] 
- 
+![Edit](https://raw.githubusercontent.com/wiki/netTiers/netTiers/images/PS_14_WebForm4EditComplete.gif)
 
 Include Directives:
 When you want to actually interact with the data, you simply have to include your the generated tiers as using directives. 
 
-<code lang="C#" linenumbers="false">
+```csharp
 using Northwind.Entities;
 using Northwind.Services;
-</code>
+```
 
 We recommend as much encapsulation as possible, with both your Service Objects and your Collection/Entity classes. 
 
-[imageauto|Using in Codebehind|{UP}DocumentationImages%2fPS_14_WebFormCodebehind2.gif] 
+![Using in Codebehind](https://raw.githubusercontent.com/wiki/netTiers/netTiers/images/PS_14_WebFormCodebehind2.gif)
 
 How to Access Code:
 
-===5.1: Quick Start Sample API===   Top 
+### 5.1: Quick Start Sample API
 
-<code lang="C#" linenumbers="true">
+```csharp
     AccountService accountsService = new AccountsService();
 
     //GetAll()
@@ -452,8 +439,6 @@ How to Access Code:
 
     //GetIX()
     TList<Accounts> accountList = accountsService.GetByAccountCreatedDate(new DateTime("1/1/2006"));
-
- 
 
      //Get()
     entity.Entitykey;
@@ -518,12 +503,13 @@ How to Access Code:
             typeof(Customers),
             typeof(TList<ChartOfAccounts>));
 
-</code>
-===5.2: Working with the Code===   Top 
+```
+
+### 5.2: Working with the Code
 
 You will quickly discover that while there is a slew code being generated, the concepts themselves are simple, and familiar concepts based on proven practices and patterns.
 
-<code lang="C#" linenumbers="false">
+```csharp
   string custId = "TRAIH";
 
     //I get a single instance of the customer I want.
@@ -560,14 +546,13 @@ You will quickly discover that while there is a slew code being generated, the c
 
      /// Call could be condensed like
     DataRepository.CustomersProvider.DeepLoad(customer, true, DeepLoadType.IncludeChildren, typeof(TList<Orders>), typeof(TList<Products>));
-</code>
-
+```
  
-===5.3: Working with the Entities===   Top 
+### 5.3: Working with the Entities
 Using Collections in .netTiers, TList<T> & VList<T>:
 .netTiers has two generic lists that it exclusively uses for your entities. TList<T> and VList<T>.  The TList<T> is the most full featured and only works with Types that implement IEntity, which are entities that are generated from a table as formerly stated. VList<T> is a list for limited View Entities that don't maintain EntityState.  
 
-<code lang="C#" linenumbers="true" >
+```csharp
     Orders order = new Orders();
     order.OrderDate = new DateTime(2001, 8, 29);
     order.ShipAddress = "302 West Main Street";
@@ -577,12 +562,9 @@ Using Collections in .netTiers, TList<T> & VList<T>:
     order.ShipPostalCode = "55512";
     order.ShipRegion = "Under the Sea";
 
- 
-
     ///Index Of, Get's the location of the order in the list
     int index = ordersList.IndexOf(order);
 
- 
 
     ///FindIndex
     ///Returns the integer value if 
@@ -593,65 +575,53 @@ Using Collections in .netTiers, TList<T> & VList<T>:
             return orders.RequiredDate < DateTime.Today.AddDays(2);
         });
 
- 
-
     ///Insert
     ///Useful if you want to insert an order in a specific location
     if (index < 0)
         ordersList.Insert(0, order);
 
- 
     ///Add
     ///Appends an order to the list
     ordersList.Add(order);
- 
 
     ///AddNew
     ///Appends a new order to the list
     ordersList.AddNew();
     ordersList[ordersList.Count - 1].OrderDate = DateTime.Today;
-
  
     ///RemoveEntity
     ///Removes the order from the list and places it in DeletedItems
     ordersList.RemoveEntity(order);
- 
 
     ///RemoveAt
     ///Removes the first entry of the list
     ordersList.RemoveAt(0);
-
  
     ///RemoveAt
     ///Removes the entity where it exists
     ordersList.Remove(order);
-
  
     ///ListChanged
     ///Fires an event when the list has changed
     ordersList.ListChanged += new System.ComponentModel.ListChangedEventHandler(ordersList_ListChanged);
 
- 
     ///IsDeletedCount
     ///Returns the count of the DeletedItems Collection
     int deletedCount = ordersList.IsDeletedCount;
     Debug.Assert(deletedCount == ordersList.DeletedItems.Count);
 
- 
     ///IsDirtyCount
     ///Returns the count of the items that have an 
     ///EntityState == EntityState.Changed
     int dirtyCount = ordersList.IsDirtyCount;
     Response.Write(string.Format("You have modified {0} entities.",dirtyCount));
 
- 
     ///IsNewCount
     ///Returns the count of the items that have an 
     ///EntityState == EntityState.Added
     int newCount  = ordersList.IsNewCount;
     Response.Write(string.Format("You have added {0} entities.", newCount));
  
-
     ///FindAllBy
     ///Returns a new List of Entities that 
     /// match the FindAllByType
@@ -662,13 +632,10 @@ Using Collections in .netTiers, TList<T> & VList<T>:
 
     TList<Orders> eList = ordersList.FindAllBy(TList<Orders>.FindAllByType.EndsWith, OrdersColumn.ShipCity, "tis");
 
- 
     ///FindAll
     ///Returns a new List of Entities that match using the Table Enum Columns
     TList<Orders> eqList = ordersList.FindAll(OrdersColumn.ShipCity, "Atlantis");
-
  
-
     ///FindAll
     ///Returns a new List of Entities using a predicate
     TList<Orders> eqList2 = ordersList.FindAll(
@@ -678,7 +645,6 @@ Using Collections in .netTiers, TList<T> & VList<T>:
                 o2.OrderDate == DateTime.Today;
         });
 
- 
     ///Exists
     ///Returns a bool if one of the criteria matches your predicate
     if (ordersList.Exists(
@@ -691,17 +657,14 @@ Using Collections in .netTiers, TList<T> & VList<T>:
     {
         Response.Write("There are orders today");
     }
-
  
     ///ToArray
     ///Creates an orders array from a list
     Orders[] orderArray = ordersList.ToArray();
- 
 
     ///ToDataSet
     ///Creates a DataSet with children relationships from your TList.
     DataSet ds = ordersList.ToDataSet(true);
-
  
     /// Filter as a string
     /// Creates a view inside of your list using a case sensitive filter
@@ -714,7 +677,6 @@ Using Collections in .netTiers, TList<T> & VList<T>:
             {
                 Debug.Assert(filteredOrder.ShipCity == "Atlantis");   
             });
- 
 
     ///To Remove the filter, you simply call RemoveFilter;
     ordersList.RemoveFilter();
@@ -723,19 +685,13 @@ Using Collections in .netTiers, TList<T> & VList<T>:
     /// Great for needing to filter on items that 
     /// different sets of entities based on criteria.
     ordersList.ApplyFilter(GetValidAtlantisOrders);
-
  
     ordersList.ForEach(delegate(Orders filteredOrder)
     {
         Debug.Assert(filteredOrder.IsValid 
             && filteredOrder.ShipCity == "Atlantis");
-
     });
-
- 
 }//End Page_Load
-
- 
 
     /// <summary>
     /// Gets the valid atlantis orders.
@@ -749,10 +705,9 @@ Using Collections in .netTiers, TList<T> & VList<T>:
                 && o.OrderDetailsCollection.Count > 0
                 && o.OrderDetailsCollection.IsValid);
     }
-
  
     void ordersList_ListChanged(object sender, System.ComponentModel.ListChangedEventArgs e)
     {
         throw new Exception("The method or operation is not implemented.");
     }
-</code>
+```
