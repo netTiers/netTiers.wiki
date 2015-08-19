@@ -1,6 +1,3 @@
-## Business Component Layer
-
-### About: Business Component Layer
 The Business Component Layer should be thought of the force field of your application.  Ok, maybe not a force field, but any request to the API should go through this layer.  The component layer, simply put, defines the boundaries for your entire business logic and data API.  
 
 The Component Layer in a nutshell then is where you will find code that controls: business processes, workflow, authorization, application health, and your data API.  Not to pigeon hole this layer too much, it's very possible that you will see many other functionalities in this layer, since it not only drives your application, but also is the lifeline of your entire application.
