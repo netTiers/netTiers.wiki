@@ -280,28 +280,17 @@ The EntityDataSource controls is useful because it uses 100% reflection to work 
 </data:EntityDataSource>
 ```
 
-(((
-*ProviderName (required) - an alias for TypeProperty; the name of the static property of the DataRepository class which returns a reference to the specific provider instance.
+* ProviderName (required) - an alias for TypeProperty; the name of the static property of the DataRepository class which returns a reference to the specific provider instance.
    ex:  ProviderName="CustomersProvider"  for Northwind.Data.DataRepository.CustomersProvider
+* EntityTypeName (required) - the fully qualified class name of the entity class that is handled by the specified data provider.
+* EntityKeyName - the name of the property that holds the primary key value.
+* EntityKeyTypeName - the fully qualified class name for the return type of the EntityKeyName property.
+* EnableTransaction - set to True if the EntityDataSource should rely on the EntityTransactionModule class to supply a TransactionManager object.
+* InsertDateTimeNames - a comma-separated list of DateTime property names to initialize to the current DateTime.Now value during an insert operation.
+* UpdateDateTimeNames - a comma-separated list of DateTime property names to initialize to the current DateTime.Now value during an update operation.
+* Filter - the value to apply to the ListBase.Filter property after a select operation (only if EnablePaging is false)
+* Sort - the value of the parameter to pass to the ListBase.Sort(string) method after a select operation (only if EnableSorting is false)
 
-*EntityTypeName (required) - the fully qualified class name of the entity class that is handled by the specified data provider.
-
-*EntityKeyName - the name of the property that holds the primary key value.
-
-*EntityKeyTypeName - the fully qualified class name for the return type of the EntityKeyName property.
-
-*EnableTransaction - set to True if the EntityDataSource should rely on the EntityTransactionModule class to supply a TransactionManager object.
-
-*InsertDateTimeNames - a comma-separated list of DateTime property names to initialize to the current DateTime.Now value during an insert operation.
-
-*UpdateDateTimeNames - a comma-separated list of DateTime property names to initialize to the current DateTime.Now value during an update operation.
-
-*Filter - the value to apply to the ListBase.Filter property after a select operation (only if EnablePaging is false)
-
-*Sort - the value of the parameter to pass to the ListBase.Sort(string) method after a select operation (only if EnableSorting is false)
-)))
-
- 
 **Example:**
 This is an example of populating a DropDownList control with data retrieved using the EntityDataSource control.
 
