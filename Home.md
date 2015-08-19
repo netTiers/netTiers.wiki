@@ -1,8 +1,8 @@
 ## Introducing .netTiers
+<img style="float: right;" src="https://raw.githubusercontent.com/wiki/netTiers/netTiers/images/features.jpg" />
 .netTiers is a set of open source code generation templates that simplify the tasks of creating customized Application Tiers for your Microsoft.Net applications in just a few minutes.
 
 .netTiers utilizes the power of the best code generation tool available today, [CodeSmith Generator](http://www.codesmithtools.com/product/generator). .netTiers generated architecture is custom to your domain, uses familiar patterns, and follows the guidance of Microsoft's recommended patterns and practices. In fact, the .netTiers base architecture is built upon the [Microsoft Enterprise Library Application Blocks](http://www.codeplex.com/entlib). Oh right, .netTiers is FREE!
-<img style="float: right;" src="https://raw.githubusercontent.com/wiki/netTiers/netTiers/images/features.jpg" />
 
 ## How easy is .netTiers?
 1. Point the .netTiers templates to an existing MS SQL Server or Oracle Database
