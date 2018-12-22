@@ -20,7 +20,7 @@ Nettiers is maintained and supported by a community of volunteers through github
 * Creates a full website project, already pre-configured and ready to begin coding against your data immediately.
 * Creates a full set of administration web controls that serves as a basic yet fully functional web administration console for database.
 * Creates a full set of typed DataSource controls for your entire API with design time support, they are similar to the ObjectDataSource, only these are full featured and are actually developer friendly.
-* Creates a full web service API for your domain, perfect for a .NET WinForms or smart client application and is simple to configure.
+* Creates a full web service SOAP API for your domain, perfect for a .NET WinForms or smart client application and is simple to configure.
 * Creates a full suite of unit tests for the data providers and provides about 50% coverage. These tests are for nUnit or Visual Studio Team System.
 * Code is fully commented throughout and ready for your documentation needs. Also follows Microsoft naming guidelines throughout.
 * Any code placed in a special folder in any of the projects, which by default is called App_Code, will automatically be included the generated project.
