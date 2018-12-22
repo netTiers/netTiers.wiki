@@ -17,6 +17,9 @@ One company was kind enough to compare multiple different data access layers.  I
 #### How can I refresh my Database schema cache?
 If CodeSmith isn't recognizing the changes in your database schema, try clicking the [...] button of the SourceTables or SourceDatabase properties from your property set.  Alternatively, you can close and re-open CodeSmith.  UPDATE: In CodeSmith 4.1+, there is a refresh schema button on the property grid toolbar.
 
+#### Why is .netTiers not picking up column type changes in my views?
+When a table changes in SQL Server specifically, it does not always update the meta data for the view.  .netTiers uses the views meta data when generating the object representing the view.  The fix is to open up the view, and re-execute it, then .netTiers should pick up correct information.
+
 ### Entity Layer
 
 #### How much deep-loading functionality does .netTier generate?
