@@ -26,6 +26,7 @@ Nettiers is maintained and supported by a community of volunteers through github
 * Any code placed in a special folder in any of the projects, which by default is called App_Code, will automatically be included the generated project.
 * The Data API consists of query support by Primary Key, Foreign Key, Indexes, ManyToMany join relationships, All, Paged Select with Filter, and Find, along with database write methods such as Insert/Update/Delete.
 * You can create your own custom stored procedures for your entities and .netTiers will generate a wrapper and all the plumbing for that procedure. This enables you to have your own logic within the .netTiers API.
+* You can enable an auto generated Caching layer for most methods in the Service layer.  This saves you the work of having to create or maintain a Cache for any of those small tables and settings you do not want to keep going back to the database to get.  The Cache layer supports refresh and removal of objects, as well as accepting a Policy object if needed.
 
 ## Special Thanks
 The .netTiers team would like to say thank you to the companies listed below for contributing resources to this project.
