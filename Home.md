@@ -6,7 +6,7 @@
 Nettiers is maintained and supported by a community of volunteers through github.
 
 ## How easy is .netTiers?
-1. Point the .netTiers templates to an existing MS SQL Server or Oracle Database
+1. Point the .netTiers templates to an existing MS SQL Server, Oracle, or MySQL Database
 2. Choose your favorite options.
 3. Watch in amazement as hundreds of man hours are literally saved in a few moments.
 
